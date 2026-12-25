@@ -6,11 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:kapilansh47@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <!-- Replace each YOUR-... link, then move the line below this comment to show it.
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="https://leetcode.com/u/YOUR-LEETCODE-ID"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  -->
+  <a href="mailto:kapilansh47@gmail.com"><img src="https://img.shields.io/badge/kapilansh47%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: kapilansh47@gmail.com"/></a>
+  <a href="https://www.linkedin.com/in/ansh-kapil-b96728374"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 </p>
 
 ---
@@ -21,7 +18,7 @@
 - 🤖 I also add AI to real applications with Spring AI: tool calling, RAG and document extraction
 - 💼 Former SDE Intern at DSD Systems, Noida, where I built CRUD dashboards and a messaging feature for a platform connecting companies and NGOs
 - 🎯 Qualified GATE 2026 (ECE)
-- 📫 Open to software development roles
+- 📫 Open to software development roles. Reach me at [kapilansh47@gmail.com](mailto:kapilansh47@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/ansh-kapil-b96728374)
 
 ---
 
